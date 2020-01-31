@@ -1,0 +1,6 @@
+[Youtube Video](https://www.youtube.com/watch?v=vn_L4OPU_rg)
+
+### Grab Attention before telling your story
+* Let me tell you why....
+* Preamble: true story... true story...
+* Call the person by name
