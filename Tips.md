@@ -1,4 +1,4 @@
-# Ted Talk
+# Angel's Cocktail
 
 ### Drama
 * Dopamine
@@ -13,3 +13,14 @@
 * Creative
 * Relaxed
 * Focus
+
+# Devil's Cocktail
+
+### Adrenaline 
+* Intolerant
+* Irritable
+* Uncreative
+
+### Cortisol
+* Memory Impaired
+* Scared
