@@ -1,3 +1,5 @@
+[Youtube Video](https://www.youtube.com/watch?v=Nj-hdQMa3uA)
+
 # Angel's Cocktail
 
 ### Drama
@@ -10,6 +12,7 @@
 * Empathy
 
 ### Laughter
+* Endorphins
 * Creative
 * Relaxed
 * Focus
@@ -24,3 +27,11 @@
 ### Cortisol
 * Memory Impaired
 * Scared
+
+# Functional Story 
+
+* Write Down your Stories
+* Index your stories
+    * Which one creates dopamine ? 
+    * Which one creates oxytocin ?
+    * Which one creates endorphins ?
